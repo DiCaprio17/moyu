@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-electron
+release
+build
+.npm-cache
+*.log
+.env
+.env.local
+.qoder
+dist-release

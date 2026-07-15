@@ -1,0 +1,37 @@
+{
+  "name": "moyu",
+  "version": "1.0.0",
+  "description": "Windows 摸鱼神器 - 透明窗口网页浏览器",
+  "author": "Moyu Team",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "pack": "npm run build && electron-builder",
+    "pack:dir": "npm run build && electron-builder --dir",
+    "pack:portable": "npm run build && electron-builder --win portable"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zustand": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^3.1.0",
+    "autoprefixer": "^10.4.16",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.9.1",
+    "esbuild": "^0.18.20",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.0.4",
+    "vite": "^4.5.5",
+    "vite-plugin-electron": "^0.14.1",
+    "vite-plugin-electron-renderer": "^0.14.5"
+  }
+}
